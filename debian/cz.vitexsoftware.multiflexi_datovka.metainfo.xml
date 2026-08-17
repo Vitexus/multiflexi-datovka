@@ -16,8 +16,8 @@
     </p>
   </description>
   <extends>com.vitexsoftware.multiflexi</extends>
-  <url type="homepage">https://github.com/VitexSoftware/multiflexi-datovka</url>
-  <url type="bugtracker">https://github.com/VitexSoftware/multiflexi-datovka/issues</url>
+  <url type="homepage">https://github.com/Vitexus/multiflexi-datovka</url>
+  <url type="bugtracker">https://github.com/Vitexus/multiflexi-datovka/issues</url>
   <developer id="cz.vitexsoftware">
     <name>VitexSoftware</name>
   </developer>

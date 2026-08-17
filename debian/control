@@ -7,10 +7,10 @@ Build-Depends:
  jq,
  appstream,
 Standards-Version: 4.7.0
-Homepage: https://github.com/VitexSoftware/multiflexi-datovka
+Homepage: https://github.com/Vitexus/multiflexi-datovka
 Rules-Requires-Root: no
-Vcs-Git: https://github.com/VitexSoftware/multiflexi-datovka.git
-Vcs-Browser: https://github.com/VitexSoftware/multiflexi-datovka
+Vcs-Git: https://github.com/Vitexus/multiflexi-datovka.git
+Vcs-Browser: https://github.com/Vitexus/multiflexi-datovka
 
 Package: multiflexi-datovka
 Architecture: all
