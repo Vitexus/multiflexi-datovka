@@ -1,0 +1,16 @@
+multiflexi-datovka for Debian
+==============================
+
+This package installs the Czech Data Box (datová schránka / ISDS) credential
+prototype as a loose class file into the shared MultiFlexi plugin directory
+`/usr/share/php/MultiFlexi/CredentialProtoType/`.
+
+Because that file is loaded outside any Composer vendor/ tree, debian/rules
+splices a small dependency-autoloading/InstalledVersions-registration snippet
+(debian/Datovka-dependency-glue.php) directly into the installed class file
+after its `namespace` declaration, so it can resolve `\Defr\CzechDataBox\*`
+classes provided by the php-dfridrich-czech-data-box package. See
+debian/rules and debian/Datovka-dependency-glue.php for details; the same
+pattern is used by multiflexi-mserver for its pohoda-connector dependency.
+
+ -- Vítězslav Dvořák <info@vitexsoftware.cz>  Mon, 17 Aug 2026 12:00:00 +0200

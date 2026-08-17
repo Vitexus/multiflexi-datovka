@@ -1,0 +1,10 @@
+#!/bin/sh
+set -e
+
+CRED_CLASS="/usr/share/php/MultiFlexi/CredentialProtoType/Datovka.php"
+
+test -f "$CRED_CLASS" || { echo "FAIL: $CRED_CLASS not found"; exit 1; }
+grep -q "class Datovka" "$CRED_CLASS" || { echo "FAIL: Datovka class not found in $CRED_CLASS"; exit 1; }
+grep -q "10dd640f-65fd-4b3d-bf0e-9b446bc28d65" "$CRED_CLASS" || { echo "FAIL: expected UUID not found in $CRED_CLASS"; exit 1; }
+
+echo "OK: Datovka PHP class installed and valid"

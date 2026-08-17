@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="addon">
+  <id>cz.vitexsoftware.multiflexi_datovka</id>
+  <icon type="stock">multiflexi-datovka</icon>
+  <metadata_license>MIT</metadata_license>
+  <project_license>MIT</project_license>
+  <name>MultiFlexi Datovka</name>
+  <summary>Czech Data Box credential prototype for MultiFlexi</summary>
+  <description>
+    <p>
+      Provides the Czech Data Box (datová schránka / ISDS) credential prototype for
+      MultiFlexi core, via the dfridrich/czech-data-box library. Supports both
+      login/password and client-certificate authentication, and includes a live
+      availability check that authenticates against the ISDS SOAP API and reports
+      whether the credential is available, misconfigured or unreachable.
+    </p>
+  </description>
+  <extends>com.vitexsoftware.multiflexi</extends>
+  <url type="homepage">https://github.com/VitexSoftware/multiflexi-datovka</url>
+  <url type="bugtracker">https://github.com/VitexSoftware/multiflexi-datovka/issues</url>
+  <developer id="cz.vitexsoftware">
+    <name>VitexSoftware</name>
+  </developer>
+  <content_rating type="oars-1.1"/>
+</component>

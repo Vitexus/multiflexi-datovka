@@ -1,0 +1,10 @@
+multiflexi-datovka (1.0.0-1) UNRELEASED; urgency=medium
+
+  * Initial release: Czech Data Box (datová schránka / ISDS) credential
+    prototype, wrapping dfridrich/czech-data-box.
+  * Supports login/password and certificate authentication.
+  * checkAvailability() authenticates via getSimpleApi()->getDataBoxInfo()
+    and classifies Misconfigured/Unavailable/Available.
+  * multiflexi-datovka-ui: web form with live connection test.
+
+ -- Vítězslav Dvořák <info@vitexsoftware.cz>  Mon, 17 Aug 2026 12:00:00 +0200

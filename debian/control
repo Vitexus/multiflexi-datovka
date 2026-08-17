@@ -1,0 +1,45 @@
+Source: multiflexi-datovka
+Section: web
+Priority: optional
+Maintainer: Vítězslav Dvořák <info@vitexsoftware.cz>
+Build-Depends:
+ debhelper-compat (= 13),
+ jq,
+ appstream,
+Standards-Version: 4.7.0
+Homepage: https://github.com/VitexSoftware/multiflexi-datovka
+Rules-Requires-Root: no
+Vcs-Git: https://github.com/VitexSoftware/multiflexi-datovka.git
+Vcs-Browser: https://github.com/VitexSoftware/multiflexi-datovka
+
+Package: multiflexi-datovka
+Architecture: all
+Multi-Arch: foreign
+Depends:
+ php-vitexsoftware-multiflexi-core,
+ multiflexi-cli (>= 2.2.0),
+ php-dfridrich-czech-data-box,
+ php-soap,
+ composer,
+ ${misc:Depends}
+Description: MultiFlexi Czech Data Box Credential Prototype
+ This repository contains the credential prototype for connecting MultiFlexi
+ to the Czech Data Box (datová schránka / ISDS) information system, via the
+ dfridrich/czech-data-box library.
+ .
+ This credential prototype defines the configuration fields required to
+ log in to a data box, either with a login/password pair or a client
+ certificate, and exposes a live availability check that authenticates
+ against the ISDS SOAP API.
+
+Package: multiflexi-datovka-ui
+Architecture: all
+Multi-Arch: foreign
+Depends:
+ multiflexi-datovka (= ${binary:Version}),
+ multiflexi-web|multiflexi-web5,
+ ${misc:Depends}
+Description: MultiFlexi Datovka UI components
+ Web UI form for the Czech Data Box credential type.
+ Tests data box connectivity via a live login and displays the
+ authenticated data box ID and owner information.

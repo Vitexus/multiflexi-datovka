@@ -1,0 +1,4 @@
+multiflexi/*.json usr/lib/multiflexi-datovka/multiflexi/
+multiflexi-datovka.svg usr/share/icons/hicolor/scalable/apps/
+debian/cz.vitexsoftware.multiflexi_datovka.metainfo.xml usr/share/metainfo/
+src/MultiFlexi/CredentialProtoType/Datovka.php usr/share/php/MultiFlexi/CredentialProtoType/

@@ -1,0 +1,58 @@
+{
+  "$schema": "https://raw.githubusercontent.com/VitexSoftware/php-vitexsoftware-multiflexi-core/refs/heads/main/schema/credential-prototype.json",
+  "uuid": "10dd640f-65fd-4b3d-bf0e-9b446bc28d65",
+  "code": "Datovka",
+  "name": "Czech Data Box",
+  "description": "Credential type for connecting to the Czech Data Box (datová schránka / ISDS) information system",
+  "version": "1.0.0",
+  "logo": "Datovka.svg",
+  "fields": [
+    {
+      "keyword": "LOGIN",
+      "type": "string",
+      "name": "Login",
+      "description": "Data box login name",
+      "hint": "abc123x",
+      "required": false
+    },
+    {
+      "keyword": "PASSWORD",
+      "type": "password",
+      "name": "Password",
+      "description": "Data box password, or certificate passphrase when Certificate File is set",
+      "hint": "",
+      "required": false
+    },
+    {
+      "keyword": "CERT_FILE",
+      "type": "string",
+      "name": "Certificate File Path",
+      "description": "Path to a PEM client certificate + key for certificate-based login",
+      "hint": "/etc/multiflexi/datovka.pem",
+      "required": false
+    },
+    {
+      "keyword": "PRODUCTION",
+      "type": "boolean",
+      "name": "Production Environment",
+      "description": "true = mojedatovaschranka.cz (live), false = czebox.cz (test)",
+      "hint": "false",
+      "required": false
+    },
+    {
+      "keyword": "DATABOX_ID",
+      "type": "string",
+      "name": "Expected Data Box ID",
+      "description": "Optional: verify credentials authenticate as this data box ID",
+      "hint": "wucb4dd",
+      "required": false
+    }
+  ],
+  "homepage": "https://github.com/VitexSoftware/multiflexi-datovka",
+  "tags": [
+    "ISDS",
+    "datová schránka",
+    "government",
+    "Czech Republic"
+  ]
+}
